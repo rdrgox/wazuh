@@ -57,7 +57,7 @@ Agregar el bloque dentro de `<ossec_config>`:
 
 ```xml
 <integration>
-  <name>custom-alert-email.pu</name>
+  <name>custom-alert-email.py</name>
   <level>14</level>
   <alert_format>json</alert_format>
 </integration>
