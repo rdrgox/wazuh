@@ -1,3 +1,3 @@
 - [Configurar Gmail](docs/wazuh_gmail_alerts_setup.md)
 - [Custom Alert](docs/wazuh_custom_alert_email.md)
-- [Configurar correo SMTP](docs/wazuh-postfix-smtp-auth-alertas-criticas)
+- [Configurar correo SMTP](docs/wazuh-postfix-smtp-auth-alertas-criticas.md)
